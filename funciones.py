@@ -35,7 +35,7 @@ while opcion != 6:
             atletas.pop(posicion)
             print(f"El atleta '{nombre}' ha sido eliminado")
         else:
-            print(f"El atleta '{nombre}' no se encuentra registrado")
+            print(f"El atleta '{nombre}' no se encuentra registrado correctamente")
 
     elif opcion == 4:
         actualizarEstado(atletas)
@@ -45,4 +45,4 @@ while opcion != 6:
         mostrarAtletas(atletas)
 
     elif opcion == 6:
-        print("Saliendo...")
+        print("Gracias por usar el sistema. Vuelva Pronto...")
