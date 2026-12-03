@@ -15,7 +15,7 @@ def leerOpcion():
             opcion = int(input("Seleccione una opción (1-6): "))
             if opcion < 1 or opcion > 6:
                 print("Error: Debe ingresar un número entre 1 y 6.")
-        except (ValueError, TabError):
+        except ValueError:
             print("Error: Debe ingresar un número entero válido.")
     return opcion
 
@@ -35,13 +35,12 @@ def validarRendimiento(rendimiento):
 def agregarAtleta(listaAtletas):
     nombre = input("Ingrese nombre completo del atleta: ")
     if not validarNombre(nombre):
-        print("Error: Caracter invalido intente de nuevo...")
+        print("Error: El nombre no puede estar vacío ni ser solo espacios en blanco.")
         return
 
     try:
         edad = int(input("Ingrese edad del atleta: "))
-
-    except (ValueError, TabError):
+    except ValueError:
         print("Error: Debe ser un número entero mayor que cero.")
         return
 
@@ -50,9 +49,9 @@ def agregarAtleta(listaAtletas):
         return
 
     try:
-        rendimiento = float(input("Ingrese rendimiento del atleta (0.0-10.0): "))
-    except (ValueError, TabError):
-        print("Error: El rendimiento debe ser un número decimal entre 0.0 y 10.0.")
+        rendimiento = float(input("Ingrese rendimiento del atleta (0.0 - 10.0): "))
+    except ValueError:
+        print("Error: El rendimiento debe ser un número decimal entre 0.0 y 10.0")
         return
 
     if not validarRendimiento(rendimiento):
