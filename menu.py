@@ -55,7 +55,7 @@ def agregarAtleta(listaAtletas):
         return
 
     if not validarRendimiento(rendimiento):
-        print("Error: El rendimiento debe ser un número decimal entre 0.0 y 10.0.")
+        print("Error: El rendimiento debe ser un número decimal entre 0.0 y 10.0")
         return
 
     atleta = {
@@ -91,7 +91,7 @@ def mostrarAtletas(listaAtletas):
         return
 
     for atleta in listaAtletas:
-        estado_texto = "Activo" if atleta["activo"] else "Inactivo"
+        estado_texto = "ACTIVO" if atleta["activo"] else "INACTIVO"
         print(f"Nombre: {atleta['nombre']}")
         print(f"Edad: {atleta['edad']}")
         print(f"Rendimiento: {atleta['rendimiento']}")
