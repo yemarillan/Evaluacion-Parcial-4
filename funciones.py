@@ -2,9 +2,9 @@ from menu import (
     mostrarMenu,
     leerOpcion,
     agregarAtleta,
-    buscar_atleta,
-    actualizar_estado,
-    mostrar_atletas
+    buscarAtleta,
+    actualizarEstado,
+    mostrarAtletas
 )
 
 atletas = []
@@ -19,7 +19,7 @@ while opcion != 6:
 
     elif opcion == 2:
         nombre = input("Ingrese el nombre del atleta a buscar: ")
-        posicion = buscar_atleta(atletas, nombre)
+        posicion = buscarAtleta(atletas, nombre)
         if posicion != -1:
             atleta = atletas[posicion]
             estado_texto = "Activo" if atleta["activo"] else "Inactivo"
@@ -30,7 +30,7 @@ while opcion != 6:
 
     elif opcion == 3:
         nombre = input("Ingrese el nombre del atleta a eliminar: ")
-        posicion = buscar_atleta(atletas, nombre)
+        posicion = buscarAtleta(atletas, nombre)
         if posicion != -1:
             atletas.pop(posicion)
             print(f"El atleta '{nombre}' ha sido eliminado")
@@ -38,11 +38,11 @@ while opcion != 6:
             print(f"El atleta '{nombre}' no se encuentra registrado")
 
     elif opcion == 4:
-        actualizar_estado(atletas)
+        actualizarEstado(atletas)
         print("Estados actualizados")
 
     elif opcion == 5:
-        mostrar_atletas(atletas)
+        mostrarAtletas(atletas)
 
     elif opcion == 6:
         print("Saliendo...")

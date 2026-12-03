@@ -69,14 +69,14 @@ def agregarAtleta(listaAtletas):
     print("Atleta agregado exitosamente.")
 
 
-def buscar_atleta(listaAtletas, nombreBuscar):
+def buscarAtleta(listaAtletas, nombreBuscar):
     for i in range(len(listaAtletas)):
         if listaAtletas[i]["nombre"] == nombreBuscar:
             return i
     return -1
 
 
-def actualizar_estado(listaAtletas):
+def actualizarEstado(listaAtletas):
     for atleta in listaAtletas:
         if atleta["rendimiento"] >= 7.5:
             atleta["activo"] = True
@@ -84,8 +84,8 @@ def actualizar_estado(listaAtletas):
             atleta["activo"] = False
 
 
-def mostrar_atletas(listaAtletas):
-    actualizar_estado(listaAtletas)
+def mostrarAtletas(listaAtletas):
+    actualizarEstado(listaAtletas)
     print("== Lista Atletas ==")
     if len(listaAtletas) == 0:
         print("No hay atletas registrados.")
